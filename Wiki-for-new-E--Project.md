@@ -1,14 +1,8 @@
-# Request 🐞 complexity by adding the issue to the E+ Project (needs official title?..E+ tracking project) 
+# Requesting 🐞 Complexity In Projects 
 
-### 1. Open the issue & add it to the E+ project using the panel on the right side of the page (see image below)
-
-![image](https://user-images.githubusercontent.com/111451622/216191469-7f5d4331-ae14-4e92-b9cc-1837c1dabd86.png)
-
-The issue will automatically be moved to **Todo** in the E+ project view **Edwin's(E+ Iteration) view**
-
-![image](https://user-images.githubusercontent.com/111451622/216193543-02bd8033-f778-4b79-a8e4-067ee909d100.png)
+### 1. If the issue is not already in the "[EnergyPlus Defect Complexity](https://github.com/orgs/NREL/projects/64/views/5)", add it to the project using the panel on the right
   
-The issue will also automatically appear in the **bugs** view as **no bug complexity**. 
+The issue will also automatically appear in the **bugs** view as **no  complexity**. 
 
 ![image](https://user-images.githubusercontent.com/111451622/216195536-c4472cdc-134b-43f8-8067-6e7164233b08.png)
 
